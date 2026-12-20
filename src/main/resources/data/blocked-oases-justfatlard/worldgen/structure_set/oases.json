@@ -1,0 +1,18 @@
+{
+	"structures": [
+		{
+			"structure": "blocked-oases-justfatlard:oasis",
+			"weight": 1
+		}
+	],
+	"placement": {
+		"type": "minecraft:random_spread",
+		"spacing": 26,
+		"separation": 10,
+		"salt": 1902553781,
+		"exclusion_zone": {
+			"other_set": "minecraft:villages",
+			"chunk_count": 4
+		}
+	}
+}

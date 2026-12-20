@@ -1,0 +1,8 @@
+{
+	"type": "blocked-oases-justfatlard:oasis",
+	"vault_chance": 0.4,
+	"biomes": "#blocked-oases-justfatlard:has_structure/oasis",
+	"spawn_overrides": {},
+	"step": "surface_structures",
+	"terrain_adaptation": "none"
+}

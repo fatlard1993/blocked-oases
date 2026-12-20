@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "blocked-oases-justfatlard",
+	"version": "${version}",
+	"name": "Blocked Oases",
+	"description": "Oases in the desert, with suspicious sand round them and now and then a trapped vault buried beside them",
+	"authors": [
+		"justfatlard"
+	],
+	"contact": {
+		"homepage": "https://github.com/fatlard1993/blocked-oases",
+		"sources": "https://github.com/fatlard1993/blocked-oases",
+		"issues": "https://github.com/fatlard1993/blocked-oases/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/blocked-oases-justfatlard/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"justfatlard.blocked_oases.BlockedOases"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=${loaderVersion}",
+		"fabric-api": "${fabricApiVersion}",
+		"minecraft": "${minecraftDependency}",
+		"java": ">=25",
+		"pandorical": ">=15.0.0"
+	},
+	"breaks": {
+		"pandorical": "<15.0.0"
+	},
+	"suggests": {
+		"loot-ender": "*"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.donate": "https://github.com/sponsors/fatlard1993"
+			}
+		}
+	}
+}
