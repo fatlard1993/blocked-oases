@@ -165,6 +165,10 @@ public final class VaultTraps implements FabricClientGameTest {
 	private static void built(ServerLevel level, Vault vault) {
 		check(level.getBlockEntity(vault.chest()) instanceof ChestBlockEntity chest && chest.getLootTable() != null,
 			"no chest with loot at the middle of the vault");
+		// Loot Ender gives each player their own copy of a single chest carrying an unrolled table, and
+		// leaves a double chest to vanilla.
+		check(level.getBlockState(vault.chest()).getValue(net.minecraft.world.level.block.ChestBlock.TYPE)
+			== net.minecraft.world.level.block.state.properties.ChestType.SINGLE, "the vault's chest is not a single chest");
 		int plates = Stage.count(level, vault.room(), s -> s.is(Blocks.BIRCH_PRESSURE_PLATE));
 		check(plates == 76, "the floor has " + plates + " plates, not every tile but the chest and the corners");
 		int detectors = Stage.count(level, vault.box(), s -> s.is(Blocks.DAYLIGHT_DETECTOR));

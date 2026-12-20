@@ -25,7 +25,7 @@ The four corners of the floor are daylight detectors, wired to the same TNT. Whi
 
 Coming in from the side is worse: the vault is cased in obsidian, and the lava belt is between that and the walls.
 
-With Loot Ender installed, every player finds their own chest and their own sand.
+With Loot Ender installed, every player finds their own chest in the vault, and the blast cannot break it. The suspicious sand is first come, first served.
 
 ## Mirages
 
