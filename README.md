@@ -8,6 +8,8 @@ And whoever crosses the desert hungry may now and then see an oasis that is not 
 
 ## Oases
 
+![An oasis in the desert: a small pond with lily pads, ringed by grass, sugar cane and three leaning palms, with a worn sandstone pillar in the sand in front](screenshots/oasis.jpg)
+
 Oases form on level desert ground, well away from villages. Each has:
 
 - a pond, two deep in the middle, with a bed of sand, clay and gravel and lily pads on top
@@ -16,6 +18,8 @@ Oases form on level desert ground, well away from villages. Each has:
 - two to four suspicious sand in the sand ring, holding sherds, gold nuggets, an emerald, cocoa beans, or something somebody dropped by the water
 
 ## Vaults
+
+![A vault opened from above: a chest in the middle of a floor of birch pressure plates, inside sandstone walls, with a ring of lava waiting behind them and obsidian beyond](screenshots/vault.jpg)
 
 About two oases in five have a vault buried beside them, under the stump. Dig straight down from the stump and you come to its roof.
 
@@ -28,6 +32,8 @@ Coming in from the side is worse: the vault is cased in obsidian, and the lava b
 With Loot Ender installed, every player finds their own chest in the vault, and the blast cannot break it. The suspicious sand is first come, first served.
 
 ## Mirages
+
+![A mirage on level sand at the foot of the badlands: palms, cane and a glint of water that are not there](screenshots/mirage.jpg)
 
 Cross the desert by day under a clear sky, with three drumsticks or fewer, and now and then an oasis shows on the sand ahead of you. Only you see it: nothing in the world changes, and nobody beside you sees a thing.
 

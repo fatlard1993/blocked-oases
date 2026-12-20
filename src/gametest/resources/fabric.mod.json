@@ -12,7 +12,8 @@
 			"justfatlard.blocked_oases.gametest.OasisGround",
 			"justfatlard.blocked_oases.gametest.VaultTraps",
 			"justfatlard.blocked_oases.gametest.Mirages",
-			"justfatlard.blocked_oases.gametest.OasisSiting"
+			"justfatlard.blocked_oases.gametest.OasisSiting",
+			"justfatlard.blocked_oases.gametest.Showcase"
 		]
 	},
 	"depends": {
