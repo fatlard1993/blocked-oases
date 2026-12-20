@@ -1,12 +1,13 @@
 {
 	"overview": [
-		"Oases in the desert: a pond under leaning palms, with suspicious sand to brush round it. Some keep a vault buried beside them, under a worn pillar, and the vault does not want to be opened."
+		"Oases in the desert: a pond under leaning palms, with suspicious sand to brush round it. Some keep a vault buried beside them, under a worn pillar, and the vault does not want to be opened. And whoever crosses the desert hungry may see one that is not there."
 	],
 	"group": "The world",
 	"versions": {
 		"1.0.0": [
 			"Oases in the desert: a pond of clear water ringed with grass, sugar cane and ferns, two to four palms leaning out over the sand with cocoa hanging under their crowns, and suspicious sand in the ground round them holding sherds, gold, an emerald or whatever someone dropped by the water.",
-			"Some oases keep a vault: a sandstone room buried beside the pond under a worn pillar, with a chest of gold, emeralds, diamonds and golden apples on a floor of birch pressure plates. Step on a plate and the TNT under the walls goes off, the walls fall, and the belt of lava standing behind them floods the room. Light detectors in its corners do the same if the sky gets in by day, so dig in at night, and then mind the sunrise."
+			"Some oases keep a vault: a sandstone room buried beside the pond under a worn pillar, with a chest of gold, emeralds, diamonds and golden apples on a floor of birch pressure plates. Step on a plate and the TNT under the walls goes off, the walls fall, and the belt of lava standing behind them floods the room. Light detectors in its corners do the same if the sky gets in by day, so dig in at night, and then mind the sunrise.",
+			"Mirages: cross the desert by day with three drumsticks or fewer and now and then an oasis shows ahead, out on the sand. Only you see it, and it fades as you come near, or when you eat."
 		]
 	}
 }

@@ -4,6 +4,8 @@ Oases in the desert. A pond of clear water ringed with grass and sugar cane, pal
 
 Some oases keep a vault. Look for a worn sandstone stump standing on a chiseled stone out past the palms: under it, a sandstone room holds a chest of gold, emeralds, diamonds and golden apples. The room does not want to be opened.
 
+And whoever crosses the desert hungry may now and then see an oasis that is not there.
+
 ## Oases
 
 Oases form on level desert ground, well away from villages. Each has:
@@ -25,11 +27,17 @@ Coming in from the side is worse: the vault is cased in obsidian, and the lava b
 
 With Loot Ender installed, every player finds their own chest and their own sand.
 
+## Mirages
+
+Cross the desert by day under a clear sky, with three drumsticks or fewer, and now and then an oasis shows on the sand ahead of you. Only you see it: nothing in the world changes, and nobody beside you sees a thing.
+
+It waits there, well off. Walk up to it and it fades from the near side as you come; eat something and it fades; leave it long enough and it fades anyway. After one, it is a while before you see another.
+
 ## Notes
 
-- Oases go in the `minecraft:desert` biome, set by the tag `blocked-oases-justfatlard:has_structure/oasis`.
+- Oases go in the `minecraft:desert` biome, set by the tag `blocked-oases-justfatlard:has_structure/oasis`. Mirages are seen in the biomes of the tag `blocked-oases-justfatlard:mirages_seen_in`, the desert too.
 - How often a vault comes with an oasis is `vault_chance` in `data/blocked-oases-justfatlard/worldgen/structure/oasis.json`; how far apart oases are is the structure set `oases.json` beside it. Both can be changed by a datapack.
 - A vault goes off only where TNT explodes: a server that turns TNT off with its game rule has vaults that flood nothing.
-- Server side only. Players need Pandorical and nothing else.
+- Server side only. Players need Pandorical and nothing else, and the mirage is ordinary blocks sent to one player, so it shows on any client.
 
 Targets the versions in this mod's `gradle.properties`.
