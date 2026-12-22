@@ -3,7 +3,7 @@
 	"id": "blocked-oases-gametest",
 	"version": "1.0.0",
 	"name": "Blocked Oases tests",
-	"description": "Loads the mod and joins a world, then lays oases and vaults as worldgen does, sets off a vault by its plates and by daylight, leaves one quiet by night, and shows a hungry player a mirage that only they see.",
+	"description": "Loads the mod and joins a world, then lays oases and vaults as worldgen does, rolls their loot, sets off a vault by its plates and by daylight, leaves one quiet by night, and shows a hungry player a mirage that only they see.",
 	"license": "MIT",
 	"environment": "*",
 	"entrypoints": {
@@ -11,6 +11,7 @@
 			"justfatlard.blocked_oases.gametest.SmokeTest",
 			"justfatlard.blocked_oases.gametest.OasisGround",
 			"justfatlard.blocked_oases.gametest.VaultTraps",
+			"justfatlard.blocked_oases.gametest.OasisLoot",
 			"justfatlard.blocked_oases.gametest.Mirages",
 			"justfatlard.blocked_oases.gametest.OasisSiting",
 			"justfatlard.blocked_oases.gametest.Showcase"
